@@ -1,0 +1,14 @@
+# Vastu Talks post generator
+
+Brand: purple #6C5CE7, light purple #B9B1FF, dark #1F1D2B, Poppins font, house-with-Vastu-grid logo (logo.svg.txt).
+Vastu AI is named **Anayra**. Language: Hinglish. Tone: practical remedies, never fear-based predictions.
+Every caption ends with the app link: https://play.google.com/store/apps/details?id=com.vastutalks.app
+Every design shows "Link caption mein hai ↓".
+
+- `shot.py page.html out.png W H` renders a still (replaces `<span>LOGO</span>` with the logo).
+- `film.py page.html out.mp4 W H seconds` films a page that defines `render(t)`; add times after to get stills.
+- `sound.py reel|tip out.wav` makes the tanpura drone + chimes soundtrack (18 s or 8 s).
+- Templates: welcome.html (1080x1350 image), tip.html (1080x1080, 8 s loop), reel.html (1080x1920, 18 s).
+
+Media goes in `media/YYYY-MM-DD/`; public URL: https://raw.githubusercontent.com/vastucompanyapp-create/vastu-talks-media/main/<path>
+`posted.md` logs what has been posted.

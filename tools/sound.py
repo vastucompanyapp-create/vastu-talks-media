@@ -1,0 +1,54 @@
+import numpy as np, sys, wave
+SR = 44100
+
+def drone(dur, root=138.59):  # C#3, tanpura-like
+    t = np.arange(int(dur*SR))/SR
+    s = np.zeros_like(t)
+    # pa (fifth), sa, sa', sa  plucked cycle every 2s, with harmonics
+    notes = [root*1.5, root*2, root*2, root]
+    for k in range(int(dur/0.5)+1):
+        f = notes[k % 4]; st = k*0.5
+        idx = t >= st
+        tt = t[idx]-st
+        env = np.exp(-tt*1.1)
+        tone = sum((0.55/h)*np.sin(2*np.pi*f*h*tt + 0.3*np.sin(2*np.pi*0.7*tt)) for h in range(1,7))
+        s[idx] += 0.10*env*tone
+    s += 0.04*np.sin(2*np.pi*root*t)*(0.7+0.3*np.sin(2*np.pi*0.25*t))
+    return s
+
+def bell(t0, f, amp, dur_total):
+    n = int(dur_total*SR); out = np.zeros(n)
+    st = int(t0*SR); L = min(n-st, int(3.5*SR))
+    tt = np.arange(L)/SR
+    sig = sum(a*np.sin(2*np.pi*f*r*tt)*np.exp(-tt*d) for r,a,d in [(1,1,1.6),(2.76,.45,3),(5.4,.25,5),(8.9,.12,8)])
+    out[st:st+L] = amp*sig*np.minimum(1, tt/0.004)
+    return out
+
+def pop(t0, amp, dur_total, f=880):
+    n = int(dur_total*SR); out = np.zeros(n)
+    st = int(t0*SR); L = int(0.12*SR); tt = np.arange(L)/SR
+    out[st:st+L] = amp*np.sin(2*np.pi*(f+600*np.exp(-tt*40))*tt)*np.exp(-tt*35)
+    return out
+
+def build(kind):
+    if kind == 'reel':
+        D = 18.0; s = drone(D)
+        for t0,f,a in [(0.7,1108.7,.22),(3.9,None,.18),(6.2,1661.2,.2),(10.3,1108.7,.18),(11.0,None,.16),(11.8,1396.9,.18),(14.4,1108.7,.24),(14.45,1661.2,.14),(15.4,2217.5,.16)]:
+            s += pop(t0,a,D) if f is None else bell(t0,f,a,D)
+        for k in range(5): s += pop(4.8+k*0.28, .05, D, f=1400)
+    else:
+        D = 8.0; s = drone(D)
+        for i in range(9): s += pop(0.3+i*0.08, .06, D, f=700+i*60)
+        for k,tt in enumerate([1.6,1.85,2.1,2.35,2.6]): s += pop(tt,.06,D,f=1000+k*100)
+        s += bell(2.85,1108.7,.26,D) + bell(2.88,1661.2,.14,D) + bell(3.3,1396.9,.14,D) + bell(4.6,1661.2,.12,D)
+    t = np.arange(len(s))/SR
+    fade = np.minimum(1, t/0.6) * np.minimum(1, (D-t)/0.8)
+    s *= fade
+    s = s/np.max(np.abs(s))*0.85
+    st = np.stack([s, np.roll(s, int(0.012*SR))*0.95], 1)  # slight stereo width
+    return (st*32767).astype(np.int16)
+
+kind, out = sys.argv[1], sys.argv[2]
+a = build(kind)
+with wave.open(out,'wb') as w:
+    w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes(a.tobytes())

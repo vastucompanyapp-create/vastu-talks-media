@@ -1,0 +1,6 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Poppins,sans-serif;color:#1F1D2B;-webkit-font-smoothing:antialiased}
+.logo{display:flex;align-items:center;gap:16px;font-weight:600;color:#6C5CE7}
+.bubble-u{background:#fff;color:#1F1D2B;border-radius:28px 28px 8px 28px;font-weight:500}
+.bubble-a{background:#2E2B40;color:#fff;border:2px solid #4A4466;border-radius:28px 28px 28px 8px}
+.chip{display:flex;align-items:center;gap:12px;border-radius:999px;font-weight:600}
