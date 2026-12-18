@@ -52,6 +52,13 @@ def build(kind):
         for k in range(5): s += pop(14.75+k*0.35,.12,D,f=1100+k*80)
         s += bell(17.5,1396.9,.16,D)
         s += bell(19.95,1108.7,.24,D) + bell(20.0,1661.2,.14,D) + bell(20.6,2217.5,.14,D)
+    elif kind == 'myth':  # 21 s, matches reel-myth.html
+        D = 21.0; s = drone(D)
+        s += bell(0.2,1108.7,.24,D) + bell(0.25,1661.2,.12,D) + pop(0.95,.12,D,f=1000)
+        for k in range(3):
+            t0 = 2.6+k*4.0; s += pop(t0+0.05,.14,D,f=900+k*100) + pop(t0+1.5,.12,D,f=1300) + bell(t0+1.8,[1108.7,1396.9,1661.2][k],.2,D)
+        s += bell(14.7,1244.5,.16,D)
+        s += bell(17.5,1108.7,.24,D) + bell(17.55,1661.2,.14,D) + bell(18.2,2217.5,.14,D)
     else:
         D = 8.0; s = drone(D)
         for i in range(9): s += pop(0.3+i*0.08, .06, D, f=700+i*60)
