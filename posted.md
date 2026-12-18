@@ -2,7 +2,7 @@
 
 Facebook Page: Vastu Talks (account id 297099637132275). Times in IST. Schedule: 5 posts a day at about 9 am, 12 pm, 3 pm, 6 pm and 9 pm.
 
-Instagram brand account: @vastutalks_9 (account id 17841450541664683). Connected 2026-12-18. All Facebook posts up to 2026-12-18 14:05 are also on Instagram, each with a pinned-style app link comment from the account (own comment ids: 18140925970669349, 18454861657134243, 18123748088093572, 18141602056794699; never reply to these).
+Instagram brand account: @vastutalks_9 (account id 17841450541664683). Connected 2026-12-18. All Facebook posts up to 2026-12-18 14:58 are also on Instagram, each with a pinned-style app link comment from the account (own comment ids: 18140925970669349, 18454861657134243, 18123748088093572, 18141602056794699, 18115698068218182; never reply to these).
 
 | Date | Type | Topic | Media | Status |
 |---|---|---|---|---|
@@ -15,7 +15,13 @@ Instagram brand account: @vastutalks_9 (account id 17841450541664683). Connected
 | 2026-12-18 14:04 | Instagram | Reel | Bedroom: South-West (backfill of Facebook post) | media/2026-12-17/bedroom-reel.mp4 | Posted, media id 18111920891209798 |
 | 2026-12-18 14:04 | Instagram | Reel (quiz) | Pooja room: North-East (backfill) | media/2026-12-18/pooja-room-quiz-reel.mp4 | Posted, media id 18148607680609293 |
 | 2026-12-18 14:05 | Instagram | Image (Do vs Don't) | Study table (backfill) | media/2026-12-18/study-table-do-dont.jpg | Posted, media id 18115420838284433 |
+| 2026-12-18 14:58 | Facebook + Instagram | Reel (23.5 s, checklist) | Naya flat: 5 Vastu checks before token (main door, kitchen, master bedroom, NE corner, balcony) · city focus Bengaluru/Pune | media/2026-12-18/flat-checklist-reel.mp4 | Posted. FB post id 297099637132275_1779273474211169 (video id 3901102410054412); IG media id 18022977767983091; IG link comment id 18115698068218182 |
 
 ## Reel caption (posted 2026-12-17 20:53, with an added comment line)
 Bedroom ki sahi direction kya hai? 🛏️ Anayra se poochiye, Vastu Talks app par 24×7 📲 https://play.google.com/store/apps/details?id=com.vastutalks.app
 #VastuTalks #VastuTips #BedroomVastu #Vastu
+
+Note: the Kitchen tip video (Facebook, scheduled 2026-12-18 19:00) is NOT yet on Instagram. Once it has gone live on Facebook, a run should post media/2026-12-17/kitchen-tip.mp4 to Instagram with the app link comment.
+
+## Replied comments
+(none yet)
