@@ -23,5 +23,7 @@ Bedroom ki sahi direction kya hai? 🛏️ Anayra se poochiye, Vastu Talks app p
 
 Note: the Kitchen tip video (Facebook, scheduled 2026-12-18 19:00) is NOT yet on Instagram. Once it has gone live on Facebook, a run should post media/2026-12-17/kitchen-tip.mp4 to Instagram with the app link comment.
 
+2026-12-18 17:52 run: no new post (Facebook kitchen tip video is scheduled for 19:00, within 90 min; it is the 6 pm-slot tip video). Kitchen tip still to go to Instagram after 19:00 — 9 pm run should do it as a catch-up. No new comments on Facebook (Windsor cache ~5.5 h old, refresh not in plan) or Instagram.
+
 ## Replied comments
 (none yet)
