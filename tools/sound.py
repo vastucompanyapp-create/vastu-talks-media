@@ -44,6 +44,14 @@ def build(kind):
         s += bell(10.1,1108.7,.26,D) + bell(10.15,1661.2,.16,D) + bell(11.0,2217.5,.14,D)
         for tt in (14.7,15.6,16.5): s += pop(tt,.14,D,f=1100)
         s += bell(18.7,1108.7,.24,D) + bell(18.75,1661.2,.14,D) + bell(19.4,2217.5,.14,D)
+    elif kind == 'checklist':  # 23.5 s, matches reel-checklist.html
+        D = 23.5; s = drone(D)
+        s += bell(0.2,1108.7,.24,D) + bell(0.25,1661.2,.12,D) + pop(0.95,.12,D,f=1000)
+        for k in range(5):
+            t0 = 2.6+k*2.4; s += pop(t0+0.05,.14,D,f=900+k*100) + bell(t0+0.25,[1108.7,1244.5,1396.9,1661.2,1864.7][k],.16,D)
+        for k in range(5): s += pop(14.75+k*0.35,.12,D,f=1100+k*80)
+        s += bell(17.5,1396.9,.16,D)
+        s += bell(19.95,1108.7,.24,D) + bell(20.0,1661.2,.14,D) + bell(20.6,2217.5,.14,D)
     else:
         D = 8.0; s = drone(D)
         for i in range(9): s += pop(0.3+i*0.08, .06, D, f=700+i*60)
