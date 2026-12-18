@@ -36,6 +36,14 @@ def build(kind):
         for t0,f,a in [(0.7,1108.7,.22),(3.9,None,.18),(6.2,1661.2,.2),(10.3,1108.7,.18),(11.0,None,.16),(11.8,1396.9,.18),(14.4,1108.7,.24),(14.45,1661.2,.14),(15.4,2217.5,.16)]:
             s += pop(t0,a,D) if f is None else bell(t0,f,a,D)
         for k in range(5): s += pop(4.8+k*0.28, .05, D, f=1400)
+    elif kind == 'quiz':  # 22 s, matches reel-quiz.html
+        D = 22.0; s = drone(D)
+        s += bell(0.3,1108.7,.24,D) + bell(0.35,1661.2,.12,D)
+        for k in range(4): s += pop(3.2+k*0.3,.14,D,f=900+k*120)
+        for k in range(5): s += pop(5.0+k,.09,D,f=1500)
+        s += bell(10.1,1108.7,.26,D) + bell(10.15,1661.2,.16,D) + bell(11.0,2217.5,.14,D)
+        for tt in (14.7,15.6,16.5): s += pop(tt,.14,D,f=1100)
+        s += bell(18.7,1108.7,.24,D) + bell(18.75,1661.2,.14,D) + bell(19.4,2217.5,.14,D)
     else:
         D = 8.0; s = drone(D)
         for i in range(9): s += pop(0.3+i*0.08, .06, D, f=700+i*60)
