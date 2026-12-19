@@ -2,7 +2,7 @@
 
 Facebook Page: Vastu Talks (account id 297099637132275). Times in IST. Schedule: 5 posts a day at about 9 am, 12 pm, 3 pm, 6 pm and 9 pm.
 
-Instagram brand account: @vastutalks_9 (account id 17841450541664683). Connected 2026-12-18. All Facebook posts up to 2026-12-18 14:58 are also on Instagram, each with a pinned-style app link comment from the account (own comment ids: 17956604265351323, 18140925970669349, 18454861657134243, 18123748088093572, 18141602056794699, 18115698068218182, 17901173292420809, 18101120177253558, 18111506135211086; never reply to these).
+Instagram brand account: @vastutalks_9 (account id 17841450541664683). Connected 2026-12-18. All Facebook posts up to 2026-12-18 14:58 are also on Instagram, each with a pinned-style app link comment from the account (own comment ids: 17956604265351323, 18140925970669349, 18454861657134243, 18123748088093572, 18141602056794699, 18115698068218182, 17901173292420809, 18101120177253558, 18111506135211086, 18143177812651166; never reply to these).
 
 | Date | Type | Topic | Media | Status |
 |---|---|---|---|---|
@@ -20,6 +20,7 @@ Instagram brand account: @vastutalks_9 (account id 17841450541664683). Connected
 | 2026-12-18 21:10 | Facebook + Instagram | Reel (21 s, myth vs fact) | South-facing flat = bura? 3 flat myths (facing, high-rise, tod-phod) · city focus Mumbai/Hyderabad | media/2026-12-18/south-facing-myth-fact-reel.mp4 | Posted. FB post id 297099637132275_1779630284175488 (video id 29707859392199949); IG media id 18116959406627455; IG link comment id 18101120177253558 |
 | 2026-12-19 08:56 | Facebook + Instagram | Reel (22 s, countdown) | 3 Vastu galtiyan in a new flat: shoes/clutter at main door, heavy almirah in NE, mirror facing bed — bina tod-phod fixes · city focus Delhi NCR (Noida/Gurgaon) | media/2026-12-19/flat-3-galtiyan-countdown-reel.mp4 | Posted. FB post id 297099637132275_1780229654115551 (video id 1884142825941215); IG media id 18119208977124935; IG link comment id 18111506135211086 |
 | 2026-12-19 11:58 | Facebook + Instagram | Image (quiz A vs B) | Flat balcony direction quiz (answer A: North/East/NE) + 3 bina tod-phod balcony tips · city focus Chennai/Kolkata | media/2026-12-19/balcony-quiz.png (.jpg for IG) | Posted. FB post id 297099637132275_1780373014101215 (photo id 1780372987434551); IG media id 18132884530905512; IG link comment id 17956604265351323 |
+| 2026-12-19 15:00 | Facebook + Instagram | Reel (20 s, quiz) — intended Trial Reel; trial not available: "Dieses Instagram-Konto hat zu wenige Follower, um Test-Reels erstellen zu können" (account has too few followers for Trial Reels), posted as normal Reel with share_to_feed | WFH desk direction quiz (answer C: face North ya East) + 3 flat WFH tips (solid wall behind, clutter-free desk, no work on bed) · city focus Bengaluru/Hyderabad | media/2026-12-19/wfh-desk-quiz-reel.mp4 | Posted. FB post id 297099637132275_1780536274084889 (video id 2375962319910580); IG media id 18132474344030409; IG link comment id 18143177812651166 |
 
 ## Reel caption (posted 2026-12-17 20:53, with an added comment line)
 Bedroom ki sahi direction kya hai? 🛏️ Anayra se poochiye, Vastu Talks app par 24×7 📲 https://play.google.com/store/apps/details?id=com.vastutalks.app
@@ -34,6 +35,8 @@ Note: the Kitchen tip video went live on Facebook at 19:00 and was posted to Ins
 2026-12-19 08:52 run: sync check OK (all posts on both). No new user comments on Facebook (Windsor cache ~20 h old) or Instagram (only own link comments). New 9 am Reel (countdown) on both.
 
 2026-12-19 11:52 run: sync check OK. No new user comments on Facebook (Windsor cache ~23.5 h old) or Instagram (only own link comments). New 12 pm image (balcony quiz) on both.
+
+2026-12-19 14:52 run: sync check OK. No new user comments on Facebook (Windsor cache ~6 h old) or Instagram (only own link comments). New 3 pm Reel (WFH quiz) on both; Trial Reel not yet allowed for @vastutalks_9 (too few followers) — retry trial on later days.
 
 ## Replied comments
 (none yet)
