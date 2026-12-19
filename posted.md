@@ -2,7 +2,7 @@
 
 Facebook Page: Vastu Talks (account id 297099637132275). Times in IST. Schedule: 5 posts a day at about 9 am, 12 pm, 3 pm, 6 pm and 9 pm.
 
-Instagram brand account: @vastutalks_9 (account id 17841450541664683). Connected 2026-12-18. All Facebook posts up to 2026-12-18 14:58 are also on Instagram, each with a pinned-style app link comment from the account (own comment ids: 18140925970669349, 18454861657134243, 18123748088093572, 18141602056794699, 18115698068218182, 17901173292420809, 18101120177253558; never reply to these).
+Instagram brand account: @vastutalks_9 (account id 17841450541664683). Connected 2026-12-18. All Facebook posts up to 2026-12-18 14:58 are also on Instagram, each with a pinned-style app link comment from the account (own comment ids: 18140925970669349, 18454861657134243, 18123748088093572, 18141602056794699, 18115698068218182, 17901173292420809, 18101120177253558, 18111506135211086; never reply to these).
 
 | Date | Type | Topic | Media | Status |
 |---|---|---|---|---|
@@ -18,6 +18,7 @@ Instagram brand account: @vastutalks_9 (account id 17841450541664683). Connected
 | 2026-12-18 14:58 | Facebook + Instagram | Reel (23.5 s, checklist) | Naya flat: 5 Vastu checks before token (main door, kitchen, master bedroom, NE corner, balcony) · city focus Bengaluru/Pune | media/2026-12-18/flat-checklist-reel.mp4 | Posted. FB post id 297099637132275_1779273474211169 (video id 3901102410054412); IG media id 18022977767983091; IG link comment id 18115698068218182 |
 | 2026-12-18 20:55 | Instagram | Tip video (8 s, catch-up) | Kitchen: South-East, Agni kona (modular kitchen angle) · city tags Mumbai/DelhiNCR | media/2026-12-17/kitchen-tip.mp4 | Posted, IG media id 18030130838938166; IG link comment id 17901173292420809 |
 | 2026-12-18 21:10 | Facebook + Instagram | Reel (21 s, myth vs fact) | South-facing flat = bura? 3 flat myths (facing, high-rise, tod-phod) · city focus Mumbai/Hyderabad | media/2026-12-18/south-facing-myth-fact-reel.mp4 | Posted. FB post id 297099637132275_1779630284175488 (video id 29707859392199949); IG media id 18116959406627455; IG link comment id 18101120177253558 |
+| 2026-12-19 08:56 | Facebook + Instagram | Reel (22 s, countdown) | 3 Vastu galtiyan in a new flat: shoes/clutter at main door, heavy almirah in NE, mirror facing bed — bina tod-phod fixes · city focus Delhi NCR (Noida/Gurgaon) | media/2026-12-19/flat-3-galtiyan-countdown-reel.mp4 | Posted. FB post id 297099637132275_1780229654115551 (video id 1884142825941215); IG media id 18119208977124935; IG link comment id 18111506135211086 |
 
 ## Reel caption (posted 2026-12-17 20:53, with an added comment line)
 Bedroom ki sahi direction kya hai? 🛏️ Anayra se poochiye, Vastu Talks app par 24×7 📲 https://play.google.com/store/apps/details?id=com.vastutalks.app
@@ -28,6 +29,8 @@ Note: the Kitchen tip video went live on Facebook at 19:00 and was posted to Ins
 2026-12-18 17:52 run: no new post (Facebook kitchen tip video is scheduled for 19:00, within 90 min; it is the 6 pm-slot tip video). Kitchen tip still to go to Instagram after 19:00 — 9 pm run should do it as a catch-up. No new comments on Facebook (Windsor cache ~5.5 h old, refresh not in plan) or Instagram.
 
 2026-12-18 20:52 run: catch-up kitchen tip to Instagram; new 9 pm Reel (myth vs fact) on both. No new user comments on Facebook (Windsor cache ~8.5 h old) or Instagram (only own link comments).
+
+2026-12-19 08:52 run: sync check OK (all posts on both). No new user comments on Facebook (Windsor cache ~20 h old) or Instagram (only own link comments). New 9 am Reel (countdown) on both.
 
 ## Replied comments
 (none yet)
