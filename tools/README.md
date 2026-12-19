@@ -7,8 +7,8 @@ Every design shows "Link caption mein hai ↓".
 
 - `shot.py page.html out.png W H` renders a still (replaces `<span>LOGO</span>` with the logo).
 - `film.py page.html out.mp4 W H seconds` films a page that defines `render(t)`; add times after to get stills.
-- `sound.py reel|quiz|checklist|myth|tip out.wav` makes the tanpura drone + chimes soundtrack (18 s, 22 s, 23.5 s or 8 s); `sound.py myth` = 21 s.
-- Templates: welcome.html (1080x1350 image), do-dont.html (1080x1350 image, Do vs Don't two-column checklist), tip.html (1080x1080, 8 s loop), reel.html (1080x1920, 18 s, chat with Anayra), reel-quiz.html (1080x1920, 22 s, quiz with countdown + answer on Vastu grid + tips; sound: quiz), reel-checklist.html (1080x1920, 23.5 s, hook + 5 checks with grid highlight + recap ticks + Anayra card; sound: checklist), reel-myth.html (1080x1920, 21 s, hook + 3 Myth cards that flip to FACT + Anayra card + end card; sound: myth).
+- `sound.py reel|quiz|checklist|myth|tip out.wav` makes the tanpura drone + chimes soundtrack (18 s, 22 s, 23.5 s or 8 s); `sound.py myth` = 21 s; `sound.py countdown` = 22 s.
+- Templates: welcome.html (1080x1350 image), do-dont.html (1080x1350 image, Do vs Don't two-column checklist), tip.html (1080x1080, 8 s loop), reel.html (1080x1920, 18 s, chat with Anayra), reel-quiz.html (1080x1920, 22 s, quiz with countdown + answer on Vastu grid + tips; sound: quiz), reel-checklist.html (1080x1920, 23.5 s, hook + 5 checks with grid highlight + recap ticks + Anayra card; sound: checklist), reel-myth.html (1080x1920, 21 s, hook + 3 Myth cards that flip to FACT + Anayra card + end card; sound: myth), reel-countdown.html (1080x1920, 22 s, hook + "Galti #3/#2/#1" cards with bina tod-phod fix + Anayra card + end card; sound: countdown).
 
 Media goes in `media/YYYY-MM-DD/`; public URL: https://raw.githubusercontent.com/vastucompanyapp-create/vastu-talks-media/main/<path>
 `posted.md` logs what has been posted.

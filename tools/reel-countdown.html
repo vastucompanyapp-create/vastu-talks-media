@@ -1,0 +1,82 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css">
+<!-- Countdown Reel template: hook -> "Galti #3, #2, #1" cards (4.5 s each, fix slides in at +1.8 s) -> Anayra card -> end card. 22 s. Sound: sound.py countdown -->
+<style>
+body{width:1080px;height:1920px;background:#1F1D2B;color:#fff;position:relative;overflow:hidden}
+.sc{position:absolute;inset:0;opacity:0}
+svg.bg{position:absolute;inset:0}
+.c{position:absolute;left:80px;right:140px}
+h1{font-weight:800;letter-spacing:-0.025em;line-height:1.05}
+.chipq{display:inline-flex;align-items:center;gap:12px;background:#6C5CE7;border-radius:999px;padding:14px 30px;font-size:34px;font-weight:700}
+.row{display:flex;align-items:center;gap:30px}
+.num{width:170px;height:170px;border-radius:50%;background:#6C5CE7;display:flex;align-items:center;justify-content:center;font-size:92px;font-weight:800;letter-spacing:-0.04em;flex:none;box-shadow:0 0 0 14px rgba(108,92,231,.25)}
+.gl{font-size:44px;font-weight:800;letter-spacing:.08em;color:#B9B1FF}
+.gc{margin-top:40px;background:#2E2B40;border:3px solid #4A4466;border-radius:36px;padding:40px 44px}
+.glab{display:inline-flex;align-items:center;gap:12px;border:3px solid #8D87A8;color:#C9C6D8;border-radius:999px;padding:8px 24px;font-size:32px;font-weight:800;letter-spacing:.05em}
+.gt{font-size:60px;font-weight:800;line-height:1.15;margin-top:24px;letter-spacing:-0.02em}
+.fx{margin-top:30px;background:#6C5CE7;border-radius:36px;padding:38px 44px}
+.flab{display:inline-flex;align-items:center;gap:12px;background:#fff;color:#6C5CE7;border-radius:999px;padding:8px 24px;font-size:32px;font-weight:800;letter-spacing:.03em}
+.ft{font-size:46px;font-weight:600;line-height:1.3;margin-top:22px}
+</style></head><body>
+<svg class="bg" width="1080" height="1920" fill="none" stroke="#6C5CE7" stroke-linecap="round"><g opacity=".22" stroke-width="2" id="rings">
+<circle cx="540" cy="760" r="300"/><circle cx="540" cy="760" r="420" stroke-dasharray="4 18"/><circle cx="540" cy="760" r="560"/><line x1="540" y1="80" x2="540" y2="1440"/><line x1="-40" y1="760" x2="1120" y2="760"/></g></svg>
+
+<!-- S1 hook -->
+<div class="sc" id="s1"><div class="c" style="top:340px">
+ <div id="h1a" class="chipq">Naya flat? Noida · Gurgaon · Delhi 🏢</div>
+ <h1 id="h1b" style="font-size:116px;margin-top:44px">3 Vastu galtiyan jo aksar log karte hain</h1>
+ <div id="h1c" style="margin-top:40px;font-size:54px;font-weight:700;line-height:1.2;color:#B9B1FF">…aur bina tod-phod fix 👇</div>
+</div></div>
+
+<!-- S2 countdown cards -->
+<div class="sc" id="s2"><div class="c" style="top:290px">
+ <div id="hd" class="row"><div class="num" id="n">#3</div><div><div class="gl">GALTI</div><div id="cnt" style="font-size:36px;color:#C9C6D8;margin-top:6px;font-weight:600">3 → 2 → 1</div></div></div>
+ <div id="gc" class="gc"><div class="glab">✗ Galti</div><div id="gt" class="gt"></div></div>
+ <div id="fx" class="fx"><div class="flab">✓ Fix · bina tod-phod</div><div id="ft" class="ft"></div></div>
+</div></div>
+
+<!-- S3 Anayra -->
+<div class="sc" id="s3"><div class="c" style="top:400px">
+ <h1 id="a1" style="font-size:86px">Aapke flat mein<br>kaunsi galti hai?</h1>
+ <div id="a2" style="margin-top:40px;font-size:50px;font-weight:600;line-height:1.3;color:#B9B1FF">2BHK ho ya 3BHK — har layout alag hota hai.</div>
+ <div id="a3" style="margin-top:56px;background:#2E2B40;border:2px solid #4A4466;border-radius:28px;padding:30px 34px;font-size:40px;line-height:1.4;color:#C9C6D8">Floor plan <b style="color:#fff">Anayra</b> ko dikhao, ya verified expert se <b style="color:#fff">live call</b> karein.</div>
+</div></div>
+
+<!-- S4 end -->
+<div class="sc" id="s4"><div class="c" style="top:360px;right:140px;display:flex;flex-direction:column;align-items:center;text-align:center">
+ <div id="lg" style="width:240px;height:240px;border-radius:60px;background:#6C5CE7;display:flex;align-items:center;justify-content:center"><span style="width:160px;height:160px;display:block;color:#fff">LOGO</span></div>
+ <h1 style="font-size:104px;margin-top:44px">Vastu Talks</h1>
+ <p style="font-size:42px;color:#C9C6D8;margin-top:16px;line-height:1.5">Anayra · Vastu AI 24×7</p>
+ <div id="dl" style="margin-top:50px;display:flex;align-items:center;gap:16px;background:#fff;color:#1F1D2B;border-radius:999px;padding:26px 40px;font-size:34px;font-weight:700"><svg width="34" height="38" viewBox="0 0 24 24" fill="none" stroke="#6C5CE7" stroke-width="2.2" stroke-linecap="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M10.5 18.5h3"/></svg>Download karein · Google Play par</div>
+ <div id="lk" style="margin-top:30px;font-size:38px;font-weight:600;color:#B9B1FF">Link caption mein hai ↓</div>
+</div></div>
+
+<script>
+const ITEMS=[
+ {g:'Main door ke saamne joote aur clutter',f:'Shoe rack side mein ya band cabinet mein rakho. Entrance saaf aur roshan rakho.'},
+ {g:'North-East kone mein bhaari almirah',f:'NE kona halka aur khula rakho. Bhaari storage South-West ki taraf shift karo.'},
+ {g:'Bed ke bilkul saamne mirror',f:'Mirror ko side wall par lagao, ya raat ko parda / cover daal do.'}];
+const T0=2.6, DT=4.5, FX=1.8;
+const cl=x=>Math.max(0,Math.min(1,x)), ease=x=>1-Math.pow(1-cl(x),3);
+const $=id=>document.getElementById(id);
+function show(id,t,a,b){const o=Math.min(cl((t-a)/0.3), b===null?1:cl((b-t)/0.3)); $(id).style.opacity=o; return o;}
+function up(id,t,a,d=40){const k=ease((t-a)/0.4);$(id).style.opacity=k;$(id).style.transform=`translateY(${d*(1-k)}px)`;}
+function pop(id,t,a){const k=ease((t-a)/0.35);$(id).style.opacity=k;$(id).style.transform=`scale(${0.85+0.15*k})`;}
+function render(t){
+  $('rings').style.transform=`rotate(${t*2}deg)`;$('rings').style.transformOrigin='540px 760px';
+  show('s1',t,0,T0); pop('h1a',t,0.0); const k=ease((t-0.15)/0.45); $('h1b').style.opacity=k; $('h1b').style.transform=`scale(${0.9+0.1*k})`;$('h1b').style.transformOrigin='left top'; up('h1c',t,0.9);
+  const E=T0+DT*ITEMS.length;
+  show('s2',t,T0,E);
+  const i=Math.max(0,Math.min(ITEMS.length-1,Math.floor((t-T0)/DT))), it=ITEMS[i], st=T0+i*DT;
+  $('n').textContent='#'+(3-i); $('gt').textContent=it.g; $('ft').textContent=it.f;
+  const nk=ease((t-st)/0.35); $('n').style.transform=`scale(${0.6+0.4*nk}) rotate(${-20*(1-nk)}deg)`;
+  up('gc',t,st+0.1,60);
+  const out=cl((st+DT-t)/0.3); $('gc').style.opacity=Math.min($('gc').style.opacity,out);
+  up('fx',t,st+FX,80); $('fx').style.opacity=Math.min($('fx').style.opacity,out);
+  const A=E;
+  show('s3',t,A,A+2.8); up('a1',t,A+0.05); up('a2',t,A+0.5); up('a3',t,A+1.0);
+  const Z=A+2.8;
+  show('s4',t,Z,null); const l=ease((t-Z-0.1)/0.6); $('lg').style.transform=`scale(${0.7+0.3*l})`; up('dl',t,Z+0.7); up('lk',t,Z+1.2);
+  $('dl').style.transform+=` scale(${1+0.03*Math.sin(Math.max(0,t-Z-1.4)*5)})`;
+}
+render(0);
+</script></body></html>
