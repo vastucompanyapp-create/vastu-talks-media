@@ -1,0 +1,97 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css">
+<!-- Checklist Reel template: hook -> 5 items (one per 2.4 s, Vastu grid highlight) -> recap checklist with ticks -> Anayra card -> end card. 23 s. Sound: sound.py checklist -->
+<style>
+body{width:1080px;height:1920px;background:#1F1D2B;color:#fff;position:relative;overflow:hidden}
+.sc{position:absolute;inset:0;opacity:0}
+svg.bg{position:absolute;inset:0}
+.c{position:absolute;left:80px;right:140px}
+h1{font-weight:800;letter-spacing:-0.025em;line-height:1.05}
+.chipq{display:inline-flex;align-items:center;gap:12px;background:#6C5CE7;border-radius:999px;padding:14px 30px;font-size:34px;font-weight:700}
+.g{position:absolute;display:flex;align-items:center;justify-content:center;font-size:34px;font-weight:700;color:#8D87A8;border:2px solid #3A3652;width:140px;height:140px}
+.row{display:flex;align-items:center;gap:24px;margin-top:26px;font-size:40px;font-weight:600;line-height:1.25}
+.tk{flex:none;width:64px;height:64px;border-radius:50%;background:#6C5CE7;display:flex;align-items:center;justify-content:center}
+.row span{color:#B9B1FF;font-weight:500}
+</style></head><body>
+<svg class="bg" width="1080" height="1920" fill="none" stroke="#6C5CE7" stroke-linecap="round"><g opacity=".22" stroke-width="2" id="rings">
+<circle cx="540" cy="760" r="300"/><circle cx="540" cy="760" r="420" stroke-dasharray="4 18"/><circle cx="540" cy="760" r="560"/><line x1="540" y1="80" x2="540" y2="1440"/><line x1="-40" y1="760" x2="1120" y2="760"/></g></svg>
+
+<!-- S1 hook -->
+<div class="sc" id="s1"><div class="c" style="top:360px">
+ <div id="h1a" class="chipq">Plant lovers, save karo 🌿</div>
+ <h1 id="h1b" style="font-size:118px;margin-top:44px">Flat mein plants rakhte ho?</h1>
+ <div id="h1c" style="margin-top:40px;font-size:56px;font-weight:700;line-height:1.2;color:#B9B1FF">Sahi direction mein rakho — 5 Vastu tips!</div>
+</div></div>
+
+<!-- S2 items -->
+<div class="sc" id="s2"><div class="c" style="top:290px">
+ <div style="display:flex;align-items:center;gap:20px"><div id="num" class="chipq">Plant 1 / 5</div></div>
+ <h1 id="ttl" style="font-size:84px;margin-top:30px;min-height:90px">Tulsi</h1>
+ <div style="position:relative;width:420px;height:420px;margin:44px auto 0" id="grid">
+  <div class="g" id="cNW" style="left:0;top:0">NW</div><div class="g" id="cN" style="left:140px;top:0">N</div><div class="g" id="cNE" style="left:280px;top:0">NE</div>
+  <div class="g" id="cW" style="left:0;top:140px">W</div><div class="g" id="cC" style="left:140px;top:140px;font-size:24px">Centre</div><div class="g" id="cE" style="left:280px;top:140px">E</div>
+  <div class="g" id="cSW" style="left:0;top:280px">SW</div><div class="g" id="cS" style="left:140px;top:280px">S</div><div class="g" id="cSE" style="left:280px;top:280px">SE</div>
+ </div>
+ <div id="sub" style="margin-top:50px;font-size:46px;line-height:1.35;text-align:center;font-weight:500"></div>
+</div></div>
+
+<!-- S3 recap -->
+<div class="sc" id="s3"><div class="c" style="top:320px">
+ <h1 style="font-size:80px">Plant <span style="color:#B9B1FF">checklist</span></h1>
+ <div id="r1" class="row"><div class="tk"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><div>Tulsi <span>· North / East / NE</span></div></div>
+ <div id="r2" class="row"><div class="tk"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><div>Money plant <span>· South-East</span></div></div>
+ <div id="r3" class="row"><div class="tk"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><div>Bamboo <span>· East</span></div></div>
+ <div id="r4" class="row"><div class="tk"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><div>Bhaari gamle <span>· South / West</span></div></div>
+ <div id="r5" class="row"><div class="tk"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><div>Kaante / sukhe <span>· andar nahi</span></div></div>
+ <div id="sv" style="margin-top:50px;font-size:42px;font-weight:700;line-height:1.3">Save karo — balcony setup mein kaam aayega!</div>
+</div></div>
+
+<!-- S4 Anayra -->
+<div class="sc" id="s4"><div class="c" style="top:420px">
+ <h1 id="a1" style="font-size:88px">Chhota flat,<br>kam dhoop?</h1>
+ <div id="a2" style="margin-top:40px;font-size:50px;font-weight:600;line-height:1.3;color:#B9B1FF">Window sill ya balcony bhi kaafi hai.</div>
+ <div id="a3" style="margin-top:56px;background:#2E2B40;border:2px solid #4A4466;border-radius:28px;padding:30px 34px;font-size:40px;line-height:1.4;color:#C9C6D8">Apne flat ke plants ke liye <b style="color:#fff">Anayra</b> se poochiye ya verified expert se <b style="color:#fff">live call</b> karein.</div>
+</div></div>
+
+<!-- S5 end -->
+<div class="sc" id="s5"><div class="c" style="top:360px;right:140px;display:flex;flex-direction:column;align-items:center;text-align:center">
+ <div id="lg" style="width:240px;height:240px;border-radius:60px;background:#6C5CE7;display:flex;align-items:center;justify-content:center"><span style="width:160px;height:160px;display:block;color:#fff">LOGO</span></div>
+ <h1 style="font-size:104px;margin-top:44px">Vastu Talks</h1>
+ <p style="font-size:42px;color:#C9C6D8;margin-top:16px;line-height:1.5">Anayra · Vastu AI 24×7</p>
+ <div id="dl" style="margin-top:50px;display:flex;align-items:center;gap:16px;background:#fff;color:#1F1D2B;border-radius:999px;padding:26px 40px;font-size:34px;font-weight:700"><svg width="34" height="38" viewBox="0 0 24 24" fill="none" stroke="#6C5CE7" stroke-width="2.2" stroke-linecap="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M10.5 18.5h3"/></svg>Download karein · Google Play par</div>
+ <div id="lk" style="margin-top:30px;font-size:38px;font-weight:600;color:#B9B1FF">Link caption mein hai ↓</div>
+</div></div>
+
+<script>
+const ITEMS=[
+ {t:'Tulsi',z:['N','E','NE'],s:'North, East ya North-East mein —<br>balcony ya khidki ke paas'},
+ {t:'Money plant',z:['SE'],s:'South-East kona achha maana jaata hai —<br>bel upar ki taraf chadhne do'},
+ {t:'Lucky bamboo',z:['E'],s:'East side mein rakho —<br>WFH desk ke paas bhi chalega'},
+ {t:'Bade, bhaari gamle',z:['S','W','SW'],s:'South ya West mein rakho —<br>North-East halka aur khula rahe'},
+ {t:'Kaante wale / sukhe',z:[],s:'Kaante wale plants andar avoid —<br>sukhe paudhe turant hata do'}];
+const T0=2.6, DT=2.4;
+const cl=x=>Math.max(0,Math.min(1,x)), ease=x=>1-Math.pow(1-cl(x),3);
+const $=id=>document.getElementById(id);
+function show(id,t,a,b){const o=Math.min(cl((t-a)/0.3), b===null?1:cl((b-t)/0.3)); $(id).style.opacity=o; return o;}
+function up(id,t,a,d=40){const k=ease((t-a)/0.4);$(id).style.opacity=k;$(id).style.transform=`translateY(${d*(1-k)}px)`;}
+function pop(id,t,a){const k=ease((t-a)/0.35);$(id).style.opacity=k;$(id).style.transform=`scale(${0.85+0.15*k})`;}
+function render(t){
+  $('rings').style.transform=`rotate(${t*2}deg)`;$('rings').style.transformOrigin='540px 760px';
+  show('s1',t,0,T0); pop('h1a',t,0.0); const k=ease((t-0.15)/0.45); $('h1b').style.opacity=k; $('h1b').style.transform=`scale(${0.9+0.1*k})`;$('h1b').style.transformOrigin='left top'; up('h1c',t,0.9);
+  const E=T0+DT*ITEMS.length;
+  show('s2',t,T0,E);
+  const i=Math.max(0,Math.min(ITEMS.length-1,Math.floor((t-T0)/DT))), it=ITEMS[i], st=T0+i*DT;
+  $('num').textContent=`Plant ${i+1} / 5`; $('ttl').textContent=it.t; $('sub').innerHTML=it.s;
+  up('ttl',t,st+0.05,30); up('sub',t,st+0.35,30);
+  const g=cl((t-st-0.2)/0.35);
+  ['NW','N','NE','W','C','E','SW','S','SE'].forEach(z=>{const el=$('c'+z), on=it.z.includes(z);
+    el.style.background=on?`rgba(108,92,231,${g})`:'transparent'; el.style.color=on&&g>0.5?'#fff':'#8D87A8';
+    el.style.boxShadow=on?`0 0 ${50*g*(0.8+0.2*Math.sin(t*6))}px rgba(185,177,255,${0.7*g})`:'none'; el.style.zIndex=on?2:1;});
+  show('s3',t,E,E+2.9); ['r1','r2','r3','r4','r5'].forEach((r,j)=>up(r,t,E+0.15+j*0.35,30)); up('sv',t,E+2.0);
+  const A=E+2.9;
+  show('s4',t,A,A+2.4); up('a1',t,A+0.05); up('a2',t,A+0.5); up('a3',t,A+1.0);
+  const Z=A+2.4;
+  show('s5',t,Z,null); const l=ease((t-Z-0.1)/0.6); $('lg').style.transform=`scale(${0.7+0.3*l})`; up('dl',t,Z+0.7); up('lk',t,Z+1.2);
+  $('dl').style.transform+=` scale(${1+0.03*Math.sin(Math.max(0,t-Z-1.4)*5)})`;
+}
+render(0);
+</script></body></html>
