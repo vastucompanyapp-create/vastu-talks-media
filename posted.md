@@ -2,7 +2,7 @@
 
 Facebook Page: Vastu Talks (account id 297099637132275). Times in IST. Schedule: 5 posts a day at about 9 am, 12 pm, 3 pm, 6 pm and 9 pm.
 
-Instagram brand account: @vastutalks_9 (account id 17841450541664683). Connected 2026-12-18. All Facebook posts up to 2026-12-18 14:58 are also on Instagram, each with a pinned-style app link comment from the account (own comment ids: 17956604265351323, 18140925970669349, 18454861657134243, 18123748088093572, 18141602056794699, 18115698068218182, 17901173292420809, 18101120177253558, 18111506135211086, 18143177812651166, 17905557963387042, 18159446131467370, 18033731519875889; never reply to these).
+Instagram brand account: @vastutalks_9 (account id 17841450541664683). Connected 2026-12-18. All Facebook posts up to 2026-12-18 14:58 are also on Instagram, each with a pinned-style app link comment from the account (own comment ids: 17956604265351323, 18140925970669349, 18454861657134243, 18123748088093572, 18141602056794699, 18115698068218182, 17901173292420809, 18101120177253558, 18111506135211086, 18143177812651166, 17905557963387042, 18159446131467370, 18033731519875889, 18084680834470832; never reply to these).
 
 | Date | Type | Topic | Media | Status |
 |---|---|---|---|---|
@@ -24,6 +24,7 @@ Instagram brand account: @vastutalks_9 (account id 17841450541664683). Connected
 | 2026-12-19 18:05 | Facebook + Instagram | Tip video (8 s, square) | Living room in a 2BHK: sofa on South/West wall, face North/East while sitting, keep Brahmasthan open (bina tod-phod) · city focus Pune/Ahmedabad | media/2026-12-19/living-room-sofa-tip.mp4 | Posted. FB post id 297099637132275_1780685464069970 (video id 41064351846514031); IG media id 18093227000280309; IG link comment id 17905557963387042 |
 | 2026-12-19 20:55 | Facebook + Instagram | Reel (21 s, chat with Anayra) | Office cabin / co-working desk: chair in South-West of cabin, face North/East, solid wall behind, no beam overhead, clutter-free desk (bina tod-phod) · city focus Mumbai/Gurgaon | media/2026-12-19/office-cabin-anayra-chat-reel.mp4 | Posted. FB post id 297099637132275_1780855180719665 (video id 1801655187564651); IG media id 18658293511058683; IG link comment id 18159446131467370 |
 | 2026-12-20 09:00 | Facebook + Instagram | Reel (23.5 s, checklist) | Flat plants checklist: Tulsi N/E/NE, money plant SE, lucky bamboo E, bhaari gamle S/W, kaante/sukhe paudhe andar nahi · city focus Jaipur/Lucknow | media/2026-12-20/flat-plants-checklist-reel.mp4 | Posted. FB post id 297099637132275_1781433543995162 (video id 29079189811780815); IG media id 18097125326209288; IG link comment id 18033731519875889 |
+| 2026-12-20 11:58 | Facebook + Instagram | Image (Do vs Don't) | Rent ka flat, bina tod-phod Do vs Don't (main door, bed SW, NE khula, gas SE / jooton ka dher, mirror facing bed, NE almirah, band ghadi) · city focus Delhi NCR (Noida)/Kolkata | media/2026-12-20/rent-flat-do-dont.png (.jpg for IG) | Posted. FB post id 297099637132275_1781563830648800 (photo id 1781563807315469); IG media id 18123342914080644; IG link comment id 18084680834470832 |
 
 ## Reel caption (posted 2026-12-17 20:53, with an added comment line)
 Bedroom ki sahi direction kya hai? 🛏️ Anayra se poochiye, Vastu Talks app par 24×7 📲 https://play.google.com/store/apps/details?id=com.vastutalks.app
@@ -45,6 +46,7 @@ Note: the Kitchen tip video went live on Facebook at 19:00 and was posted to Ins
 
 2026-12-19 20:52 run: sync check OK. No new user comments on Facebook (Windsor cache ~12 h old, no rows) or Instagram (only own link comments). New 9 pm Reel (office cabin chat with Anayra) on both. New template tools/reel-chat21.html + sound.py chat21.
 2026-12-20 08:52 run: sync check OK. No new user comments on Facebook (Windsor cache ~18 h old, no rows) or Instagram (only own link comments). New 9 am Reel (plants checklist) on both. New template tools/reel-checklist-plants.html.
+2026-12-20 11:52 run: sync check OK. No new user comments on Facebook (Windsor cache ~21 h old, no rows) or Instagram (only own link comments). New 12 pm image (rent flat Do vs Don't) on both. New template tools/do-dont-rent.html.
 
 ## Replied comments
 (none yet)
