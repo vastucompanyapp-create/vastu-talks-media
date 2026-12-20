@@ -1,0 +1,83 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css">
+<!-- Myth vs Fact Reel template: hook -> 3 myth cards that flip to FACT (4 s each) -> Anayra card -> end card. 21 s. Sound: sound.py myth -->
+<style>
+body{width:1080px;height:1920px;background:#1F1D2B;color:#fff;position:relative;overflow:hidden}
+.sc{position:absolute;inset:0;opacity:0}
+svg.bg{position:absolute;inset:0}
+.c{position:absolute;left:80px;right:140px}
+h1{font-weight:800;letter-spacing:-0.025em;line-height:1.05}
+.chipq{display:inline-flex;align-items:center;gap:12px;background:#6C5CE7;border-radius:999px;padding:14px 30px;font-size:34px;font-weight:700}
+.stage{position:relative;height:640px;margin-top:40px;perspective:2200px}
+.card{position:absolute;inset:0;border-radius:40px;padding:56px 52px;backface-visibility:hidden;display:flex;flex-direction:column;justify-content:center}
+.myth{background:#2E2B40;border:3px solid #4A4466}
+.fact{background:#6C5CE7;transform:rotateY(180deg)}
+.lab{display:inline-flex;align-self:flex-start;align-items:center;gap:14px;border-radius:999px;padding:12px 28px;font-size:36px;font-weight:800;letter-spacing:.06em}
+.myth .lab{border:3px solid #8D87A8;color:#C9C6D8}
+.fact .lab{background:#fff;color:#6C5CE7}
+.mt{font-size:64px;font-weight:800;line-height:1.15;margin-top:36px;letter-spacing:-0.02em}
+.ft{font-size:48px;font-weight:600;line-height:1.3;margin-top:34px}
+.x{position:absolute;right:44px;top:44px;width:96px;height:96px;border-radius:50%;background:#3A3652;display:flex;align-items:center;justify-content:center}
+</style></head><body>
+<svg class="bg" width="1080" height="1920" fill="none" stroke="#6C5CE7" stroke-linecap="round"><g opacity=".22" stroke-width="2" id="rings">
+<circle cx="540" cy="760" r="300"/><circle cx="540" cy="760" r="420" stroke-dasharray="4 18"/><circle cx="540" cy="760" r="560"/><line x1="540" y1="80" x2="540" y2="1440"/><line x1="-40" y1="760" x2="1120" y2="760"/></g></svg>
+
+<!-- S1 hook -->
+<div class="sc" id="s1"><div class="c" style="top:360px">
+ <div id="h1a" class="chipq">Myth ya Fact? 🤔</div>
+ <h1 id="h1b" style="font-size:112px;margin-top:44px">Flat ka paint kar rahe ho?</h1>
+ <div id="h1c" style="margin-top:40px;font-size:54px;font-weight:700;line-height:1.2;color:#B9B1FF">Pehle ye 3 colour myths dekho 🎨👇</div>
+</div></div>
+
+<!-- S2 myth/fact cards -->
+<div class="sc" id="s2"><div class="c" style="top:300px">
+ <div id="num" class="chipq">Myth 1 / 3</div>
+ <div class="stage"><div id="flip" style="position:absolute;inset:0;transform-style:preserve-3d">
+  <div class="card myth"><div class="lab">✗ MYTH</div><div id="mt" class="mt"></div></div>
+  <div class="card fact"><div class="lab">✓ FACT</div><div id="ft" class="ft"></div></div>
+ </div></div>
+</div></div>
+
+<!-- S3 Anayra -->
+<div class="sc" id="s3"><div class="c" style="top:400px">
+ <h1 id="a1" style="font-size:86px">Kis room mein<br>kaunsa colour?</h1>
+ <div id="a2" style="margin-top:40px;font-size:50px;font-weight:600;line-height:1.3;color:#B9B1FF">Pune ho ya Bengaluru — har room ki direction alag hoti hai.</div>
+ <div id="a3" style="margin-top:56px;background:#2E2B40;border:2px solid #4A4466;border-radius:28px;padding:30px 34px;font-size:40px;line-height:1.4;color:#C9C6D8">Room ki direction <b style="color:#fff">Anayra</b> ko batao, ya verified expert se <b style="color:#fff">live call</b> karein.</div>
+</div></div>
+
+<!-- S4 end -->
+<div class="sc" id="s4"><div class="c" style="top:360px;right:140px;display:flex;flex-direction:column;align-items:center;text-align:center">
+ <div id="lg" style="width:240px;height:240px;border-radius:60px;background:#6C5CE7;display:flex;align-items:center;justify-content:center"><span style="width:160px;height:160px;display:block;color:#fff">LOGO</span></div>
+ <h1 style="font-size:104px;margin-top:44px">Vastu Talks</h1>
+ <p style="font-size:42px;color:#C9C6D8;margin-top:16px;line-height:1.5">Anayra · Vastu AI 24×7</p>
+ <div id="dl" style="margin-top:50px;display:flex;align-items:center;gap:16px;background:#fff;color:#1F1D2B;border-radius:999px;padding:26px 40px;font-size:34px;font-weight:700"><svg width="34" height="38" viewBox="0 0 24 24" fill="none" stroke="#6C5CE7" stroke-width="2.2" stroke-linecap="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M10.5 18.5h3"/></svg>Download karein · Google Play par</div>
+ <div id="lk" style="margin-top:30px;font-size:38px;font-weight:600;color:#B9B1FF">Link caption mein hai ↓</div>
+</div></div>
+
+<script>
+const ITEMS=[
+ {m:'Dark colour lagaya to Vastu kharab',f:'Aksar halke shades suggest kiye jaate hain kyunki chhota flat bada aur roshan lagta hai. South-West bedroom mein beige ya earthy tones bhi achhe maane jaate hain.'},
+ {m:'Poore flat mein ek hi colour best hai',f:'Direction ke hisaab se shade chuno: North mein light green ya blue, East mein white ya cream, kitchen (South-East) mein peach ya light orange.'},
+ {m:'Colour badalne ke liye repaint zaroori hai',f:'Bina tod-phod: cushions, curtains, rug, bedsheet aur wall art se sahi colour room mein laao.'}];
+const T0=2.6, DT=4.0, FL=1.5;
+const cl=x=>Math.max(0,Math.min(1,x)), ease=x=>1-Math.pow(1-cl(x),3), eio=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const $=id=>document.getElementById(id);
+function show(id,t,a,b){const o=Math.min(cl((t-a)/0.3), b===null?1:cl((b-t)/0.3)); $(id).style.opacity=o; return o;}
+function up(id,t,a,d=40){const k=ease((t-a)/0.4);$(id).style.opacity=k;$(id).style.transform=`translateY(${d*(1-k)}px)`;}
+function pop(id,t,a){const k=ease((t-a)/0.35);$(id).style.opacity=k;$(id).style.transform=`scale(${0.85+0.15*k})`;}
+function render(t){
+  $('rings').style.transform=`rotate(${t*2}deg)`;$('rings').style.transformOrigin='540px 760px';
+  show('s1',t,0,T0); pop('h1a',t,0.0); const k=ease((t-0.15)/0.45); $('h1b').style.opacity=k; $('h1b').style.transform=`scale(${0.9+0.1*k})`;$('h1b').style.transformOrigin='left top'; up('h1c',t,0.9);
+  const E=T0+DT*ITEMS.length;
+  show('s2',t,T0,E);
+  const i=Math.max(0,Math.min(ITEMS.length-1,Math.floor((t-T0)/DT))), it=ITEMS[i], st=T0+i*DT;
+  $('num').textContent=(t-st<FL?'Myth ':'Fact ')+`${i+1} / 3`; $('mt').textContent=it.m; $('ft').textContent=it.f;
+  const ent=ease((t-st)/0.35), fl=eio((t-st-FL)/0.5);
+  $('flip').style.opacity=ent; $('flip').style.transform=`translateY(${40*(1-ent)}px) rotateY(${180*fl}deg) scale(${1-0.06*Math.sin(Math.PI*fl)})`;
+  const A=E;
+  show('s3',t,A,A+2.8); up('a1',t,A+0.05); up('a2',t,A+0.5); up('a3',t,A+1.0);
+  const Z=A+2.8;
+  show('s4',t,Z,null); const l=ease((t-Z-0.1)/0.6); $('lg').style.transform=`scale(${0.7+0.3*l})`; up('dl',t,Z+0.7); up('lk',t,Z+1.2);
+  $('dl').style.transform+=` scale(${1+0.03*Math.sin(Math.max(0,t-Z-1.4)*5)})`;
+}
+render(0);
+</script></body></html>
