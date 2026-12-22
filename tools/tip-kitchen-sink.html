@@ -1,0 +1,47 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css">
+<style>
+body{width:1080px;height:1080px;background:#1F1D2B;color:#fff;position:relative;overflow:hidden}
+#all{position:absolute;inset:0}
+.top{position:absolute;left:70px;right:70px;top:60px;display:flex;justify-content:space-between;align-items:center}
+.grid{position:absolute;left:290px;top:170px;width:500px;height:500px;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.cell{border:3px solid #4A4466;border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:30px;font-weight:700;color:#8F88B8;background:#26233A;position:relative}
+.cell small{text-align:center;font-size:20px;font-weight:500;margin-top:4px}
+.roof{position:absolute;left:250px;top:62px}
+.t1{position:absolute;left:70px;right:70px;top:715px;text-align:center;font-size:52px;font-weight:800;letter-spacing:-0.02em;line-height:1.15}
+.t1 span{color:#B9B1FF}
+.t2{position:absolute;left:60px;right:60px;top:870px;text-align:center;font-size:32px;color:#C9C6D8;line-height:1.45}
+.t2 b{color:#fff;font-weight:600}
+</style></head><body><div id="all">
+<div class="top">
+ <div class="logo" style="font-size:30px;color:#B9B1FF"><span style="width:44px;height:44px;display:block;color:#B9B1FF">LOGO</span>Vastu Talks</div>
+ <div class="chip" style="background:#6C5CE7;color:#fff;padding:12px 24px;font-size:24px">Vastu Tip · Modular Kitchen</div>
+</div>
+<div class="grid" id="grid">
+ <div class="cell">NW</div><div class="cell hv" id="n" style="font-size:26px">N<small>paani theek</small></div><div class="cell hv" id="ne" style="font-size:26px">NE<small>Sink / RO</small></div>
+ <div class="cell">W</div><div class="cell" id="bs" style="font-size:22px">Gap<small>rakhein</small></div><div class="cell" id="e" style="font-size:26px">E<small>muh East →</small></div>
+ <div class="cell">SW</div><div class="cell">S</div>
+ <div class="cell hv" id="se" style="font-size:26px">SE<small>Gas stove</small></div>
+</div>
+<div class="t1" id="t1">Gas aur sink kahan rakhein?<br><span id="ans">Gas South-East · Sink North-East</span></div>
+<div class="t2" id="t2">Gas aur sink <b>bilkul saath nahi</b>, beech mein thoda gap. Khana banate waqt muh <b>East</b> ki taraf. <b>Save karein!</b><br>Anayra se poochiye. <b style="color:#B9B1FF">App link caption mein ↓</b></div>
+</div>
+<script>
+const ease=x=>x<0?0:x>1?1:1-Math.pow(1-x,3);
+const cl=x=>Math.max(0,Math.min(1,x));
+const cells=[...document.querySelectorAll('.cell')];
+const hv=['se','ne','n'].map(i=>document.getElementById(i));
+const bs=document.getElementById('bs');const ne=document.getElementById('bs');const fc=['e'].map(i=>document.getElementById(i));
+function render(t){
+  const all=document.getElementById('all');
+  all.style.opacity = t>7.3? 1-cl((t-7.3)/0.6) : cl(t/0.5);
+  cells.forEach((c,i)=>{const k=ease((t-0.3-i*0.08)/0.5);c.style.opacity=k;c.style.transform=`scale(${0.85+0.15*k})`;c.style.background='#26233A';c.style.borderColor='#4A4466';c.style.color='#8F88B8';c.style.borderStyle='solid'});
+  hv.forEach((c,j)=>{const k=ease((t-1.7-j*0.35)/0.4);if(k>0){c.style.background=`rgba(108,92,231,${k})`;c.style.borderColor='#B9B1FF';c.style.color='#fff';c.style.transform=`scale(${1+0.08*Math.sin(cl((t-1.7-j*0.35)/0.5)*Math.PI)})`}});
+  fc.forEach((c,j)=>{const k=ease((t-2.6-j*0.3)/0.4);if(k>0){c.style.background=`rgba(185,177,255,${0.35*k})`;c.style.borderColor='#B9B1FF';c.style.color='#fff'}});
+  const kb=ease((t-3.0)/0.4);if(kb>0){bs.style.borderColor='#B9B1FF';bs.style.borderStyle='dashed';bs.style.color='#fff';ne.style.borderColor='#B9B1FF';ne.style.borderStyle='dashed';ne.style.color='#fff'}
+  const q=ease((t-0.3)/0.5),a=ease((t-3.3)/0.6),b=ease((t-4.6)/0.6);
+  const t1=document.getElementById('t1');t1.style.opacity=q;t1.style.transform=`translateY(${30*(1-q)}px)`;
+  const an=document.getElementById('ans');an.style.opacity=a;an.style.display='inline-block';an.style.transform=`translateY(${20*(1-a)}px)`;
+  const t2=document.getElementById('t2');t2.style.opacity=b;t2.style.transform=`translateY(${30*(1-b)}px)`;
+}
+render(0);
+</script></body></html>
