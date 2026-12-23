@@ -2,7 +2,10 @@
 
 Brand: purple #6C5CE7, light purple #B9B1FF, dark #1F1D2B, Poppins font, house-with-Vastu-grid logo (logo.svg.txt).
 Vastu AI is named **Anayra**. Language: Hinglish. Tone: practical remedies, never fear-based predictions.
-Every caption ends with the app link: https://play.google.com/store/apps/details?id=com.vastutalks.app
+Every caption ends with BOTH app links (since 2026-12-23):
+  📲 Android: https://play.google.com/store/apps/details?id=com.vastutalks.app
+  🍎 iPhone: https://apps.apple.com/in/app/vastutalks/id6845352319
+Designs' download pill reads "Download karein · Android & iPhone".
 Every design shows "Link caption mein hai ↓".
 
 - `shot.py page.html out.png W H` renders a still (replaces `<span>LOGO</span>` with the logo).
