@@ -74,6 +74,14 @@ def build(kind):
             t0 = 2.6+k*4.5; s += pop(t0+0.05,.16,D,f=1200-k*150) + bell(t0+1.9,[1108.7,1396.9,1661.2][k],.2,D)
         s += bell(16.2,1244.5,.16,D)
         s += bell(19.0,1108.7,.24,D) + bell(19.05,1661.2,.14,D) + bell(19.7,2217.5,.14,D)
+    elif kind == 'quiz16':  # 16 s, matches reel-quiz16-locker.html
+        D = 16.0; s = drone(D)
+        s += bell(0.05,1108.7,.24,D) + bell(0.1,1661.2,.12,D)
+        for k in range(3): s += pop(1.65+k*0.25,.14,D,f=900+k*120)
+        for k in range(3): s += pop(5.0+k,.11,D,f=1500)
+        s += bell(8.0,1108.7,.26,D) + bell(8.05,1661.2,.16,D) + bell(8.7,2217.5,.14,D)
+        for tt in (11.6,12.3): s += pop(tt,.14,D,f=1100)
+        s += bell(14.0,1108.7,.24,D) + bell(14.05,1661.2,.14,D) + pop(15.1,.12,D,f=1300)
     elif kind == 'chat21':  # 21 s, matches reel-chat21.html
         D = 21.0; s = drone(D)
         s += bell(0.2,1108.7,.24,D) + bell(0.25,1661.2,.12,D) + pop(0.9,.12,D,f=1000)
