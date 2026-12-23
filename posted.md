@@ -76,5 +76,13 @@ Note: the Kitchen tip video went live on Facebook at 19:00 and was posted to Ins
 2026-12-22 20:52 run: sync check OK. No new user comments on Facebook (Windsor cache ~12 h old, no rows) or Instagram (only own link comments). New 9 pm Reel (small flat 3 galtiyan countdown) on both. New template tools/reel-countdown-smallflat.html. Own IG link comment 18125457766952994 (never reply).
 2026-12-23 08:52 run: sync check OK. No new user comments on Facebook (Windsor cache ~18 h old, no rows) or Instagram (only own link comments). New 9 am Reel (flat electronics myth vs fact) on both. New template tools/reel-myth-electronics.html. Own IG link comment 18076495439789180 (never reply).
 
+## Performance notes
+(Updated by the weekly report; daily runs favour what works here.)
+2026-12-23 (data 17-22 Dec, Windsor cache ~1 day old): Instagram 1 follower, ~430 views over 28 posts, 2 likes, 1 save, 0 shares, no real comments. Facebook 2-21 viewers per post, 0 reactions.
+- Best: quiz Reels (pooja room quiz 91 IG views, sleep direction quiz 32) and myth vs fact Reels (flat colours 41). Facebook best: new-flat move-in chat Reel (21 viewers).
+- Weakest: images (1-5 reach on IG) and 8 s tip videos (2-6 views).
+- Average Reel watch time only 1-5 s on ~20 s Reels -> hook must be fully visible on frame 0, Reels 12-18 s, content by 1.5-2 s.
+- Owner asked (2026-12-23) to focus on engagement: more quiz + myth vs fact, one-word comment questions, save/share lines.
+
 ## Replied comments
 (none yet)
