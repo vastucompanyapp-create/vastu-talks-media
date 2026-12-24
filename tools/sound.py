@@ -67,6 +67,13 @@ def build(kind):
             t0 = 2.6+k*4.0; s += pop(t0+0.05,.14,D,f=900+k*100) + pop(t0+1.5,.12,D,f=1300) + bell(t0+1.8,[1108.7,1396.9,1661.2][k],.2,D)
         s += bell(14.7,1244.5,.16,D)
         s += bell(17.5,1108.7,.24,D) + bell(17.55,1661.2,.14,D) + bell(18.2,2217.5,.14,D)
+    elif kind == 'myth17':  # 17 s, matches reel-myth17-bedroom.html
+        D = 17.0; s = drone(D)
+        s += bell(0.05,1108.7,.24,D) + bell(0.1,1661.2,.12,D)
+        for k in range(3):
+            t0 = 1.6+k*3.6; s += pop(t0+0.05,.14,D,f=900+k*100) + pop(t0+1.3,.12,D,f=1300) + bell(t0+1.55,[1108.7,1396.9,1661.2][k],.2,D)
+        s += bell(12.5,1244.5,.16,D)
+        s += bell(15.05,1108.7,.24,D) + bell(15.1,1661.2,.14,D) + pop(16.0,.12,D,f=1300)
     elif kind == 'countdown':  # 22 s, matches reel-countdown.html
         D = 22.0; s = drone(D)
         s += bell(0.2,1108.7,.24,D) + bell(0.25,1661.2,.12,D) + pop(0.95,.12,D,f=1000)
