@@ -17,3 +17,4 @@ Every design shows "Link caption mein hai ↓".
 Media goes in `media/YYYY-MM-DD/`; public URL: https://raw.githubusercontent.com/vastucompanyapp-create/vastu-talks-media/main/<path>
 `posted.md` logs what has been posted.
 - reel-myth17-bedroom.html: 17 s Myth vs Fact Reel (bedroom myths: mirror, bed ke neeche storage, bed kis deewar se); hook fully visible on frame 0, 3 flips of 3.6 s with comment prompt, '0,1,2 ya 3?' count question, 2 s end card with send + loop line. Sound: myth17.
+- reel-myth17-wfh.html: myth17 variant (WFH desk myths: bed par kaam, khidki peeche, desk par cactus); send line 'roz WFH karta hai'. Sound: myth17.
