@@ -19,3 +19,4 @@ Media goes in `media/YYYY-MM-DD/`; public URL: https://raw.githubusercontent.com
 - reel-myth17-bedroom.html: 17 s Myth vs Fact Reel (bedroom myths: mirror, bed ke neeche storage, bed kis deewar se); hook fully visible on frame 0, 3 flips of 3.6 s with comment prompt, '0,1,2 ya 3?' count question, 2 s end card with send + loop line. Sound: myth17.
 - reel-myth17-wfh.html: myth17 variant (WFH desk myths: bed par kaam, khidki peeche, desk par cactus); send line 'roz WFH karta hai'. Sound: myth17.
 - reel-quiz16-moneyplant.html: quiz16 variant (money plant in a flat, answer B South-East, lights SE only; send line 'jiske ghar money plant hai'). Sound: quiz16.
+- tip-windows.html: tip variant (flat windows: subah North/East/NE khidki kholo, SW par mote parde; ends with "Aapki balcony kis direction mein?" one-word question + family send line).
