@@ -22,3 +22,4 @@ Media goes in `media/YYYY-MM-DD/`; public URL: https://raw.githubusercontent.com
 - reel-quiz16-pitron-photo.html: quiz16 variant (pitron/purvajon ki photo, answer B South wall, lights S only; family-group send line). Sound: quiz16.
 - tip-windows.html: tip variant (flat windows: subah North/East/NE khidki kholo, SW par mote parde; ends with "Aapki balcony kis direction mein?" one-word question + family send line).
 - reel-quiz16-tv.html: quiz16 variant (living room TV wall, answer B South-East, lights SE only; send line 'naya TV unit lagwa raha hai'). Sound: quiz16.
+- carousel-quiz-water-purifier.html: carousel variant (kitchen RO / water purifier, answer B North-East/North, lights NE+N; option letters all same colour so the answer isn't given away; hook 104px with nbsp before emoji).

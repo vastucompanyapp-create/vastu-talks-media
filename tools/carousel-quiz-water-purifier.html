@@ -1,0 +1,110 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css">
+<!-- Carousel quiz template, 1080x1350. Render slide N with: shot.py "carousel-quiz-water-purifier.html#N" out.png 1080 1350 -->
+<style>
+body{width:1080px;height:1350px;background:#1F1D2B;color:#fff;position:relative;overflow:hidden}
+.slide{display:none;position:absolute;inset:0}
+.slide.on{display:block}
+svg.bg{position:absolute;inset:0}
+.logo{position:absolute;left:80px;top:72px;font-size:32px;color:#B9B1FF}
+.pg{position:absolute;right:80px;top:84px;font-size:28px;font-weight:700;color:#8F89B0}
+.tag{position:absolute;left:80px;top:170px;display:inline-block;background:#6C5CE7;color:#fff;font-weight:700;font-size:28px;padding:10px 26px;border-radius:999px;letter-spacing:.04em}
+.hook{position:absolute;left:80px;right:80px;top:270px;font-size:112px;font-weight:800;line-height:1.02;letter-spacing:-0.03em}
+.hook span,.big span{color:#B9B1FF}
+.sub{position:absolute;left:80px;right:80px;font-size:44px;font-weight:600;line-height:1.25;color:#E8E6F2}
+.swipe{position:absolute;right:80px;bottom:96px;background:#6C5CE7;border-radius:999px;padding:24px 44px;font-size:44px;font-weight:800}
+.ask{position:absolute;left:80px;right:80px;bottom:96px;text-align:center;background:#2E2B40;border:3px solid #6C5CE7;border-radius:999px;padding:24px;font-size:42px;font-weight:700}
+.ask span{color:#B9B1FF}
+.letter{position:absolute;left:80px;top:250px;width:180px;height:180px;border-radius:999px;background:#6C5CE7;font-size:110px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.letter.l2{background:#B9B1FF;color:#1F1D2B}
+.big{position:absolute;left:80px;right:80px;top:470px;font-size:88px;font-weight:800;line-height:1.06;letter-spacing:-0.025em}
+.visual{position:absolute;left:50%;transform:translateX(-50%) scale(1.05);transform-origin:top center;top:690px}
+.card{position:absolute;left:80px;right:80px;background:#26233A;border-radius:32px;padding:28px 36px}
+.check{display:flex;gap:20px;align-items:flex-start;font-size:40px;font-weight:600;line-height:1.25;margin:16px 0}
+.check .i{flex:none;width:56px;height:56px;border-radius:999px;display:flex;align-items:center;justify-content:center;font-size:34px;font-weight:800}
+.yes{background:#6C5CE7}.no{background:#4A4466}
+.save{position:absolute;left:80px;right:80px;bottom:80px;text-align:center;background:#B9B1FF;color:#1F1D2B;border-radius:999px;padding:22px;font-size:38px;font-weight:800;white-space:nowrap}
+.cta{display:flex;align-items:center;justify-content:center;gap:16px;background:#6C5CE7;border-radius:999px;padding:28px;font-size:40px;font-weight:700}
+</style></head><body>
+<svg class="bg" width="1080" height="1350" fill="none" stroke="#6C5CE7" stroke-linecap="round">
+<g opacity=".22" stroke-width="2"><circle cx="980" cy="1180" r="200"/><circle cx="980" cy="1180" r="300" stroke-dasharray="4 16"/><circle cx="980" cy="1180" r="400"/></g>
+</svg>
+
+<!-- 1: hook -->
+<div class="slide" id="s1">
+ <div class="logo"><span style="width:48px;height:48px;display:block;color:#B9B1FF">LOGO</span>Vastu Talks</div>
+ <div class="pg">1 / 6</div>
+ <div class="tag">QUIZ · KITCHEN VASTU</div>
+ <div class="hook" style="font-size:104px">RO kahan hai?&nbsp;💧<br><span>Sahi jagah</span> batao!</div>
+ <div class="sub" style="top:640px">Kitchen ka water purifier — 1 sawaal.<br>Aapka answer: <b style="color:#B9B1FF">A, B ya C?</b></div>
+ <div style="position:absolute;left:80px;right:80px;top:810px;display:flex;gap:16px;font-size:31px;white-space:nowrap;font-weight:700">
+  <div style="background:#2E2B40;border:2px solid #6C5CE7;border-radius:999px;padding:14px 24px">A · Gas ke paas</div>
+  <div style="background:#2E2B40;border:2px solid #B9B1FF;border-radius:999px;padding:14px 24px">B · NE / North</div>
+  <div style="background:#2E2B40;border:2px solid #6C5CE7;border-radius:999px;padding:14px 24px">C · South-West</div></div>
+ <div class="swipe">Swipe karo →</div>
+</div>
+
+<!-- 2,3,4: options -->
+<div class="slide" id="s2">
+ <div class="pg">2 / 6</div>
+ <div class="letter">A</div>
+ <div class="big">Gas stove ke<br><span>bilkul bagal mein</span> 🔥</div>
+ <div class="visual" id="v2"></div>
+ <div class="ask">Comment karo: <span>A, B ya C?</span> 👇</div>
+</div>
+<div class="slide" id="s3">
+ <div class="pg">3 / 6</div>
+ <div class="letter">B</div>
+ <div class="big">North-East<br><span>ya North side</span> 💧</div>
+ <div class="visual" id="v3"></div>
+ <div class="ask">Comment karo: <span>A, B ya C?</span> 👇</div>
+</div>
+<div class="slide" id="s4">
+ <div class="pg">4 / 6</div>
+ <div class="letter">C</div>
+ <div class="big">South-West<br><span>kone mein</span> 🧭</div>
+ <div class="visual" id="v4"></div>
+ <div class="ask">Comment karo: <span>A, B ya C?</span> 👇</div>
+</div>
+
+<!-- 5: answer + checklist -->
+<div class="slide" id="s5">
+ <div class="pg">5 / 6</div>
+ <div class="tag" style="top:84px">SAHI JAWAB</div>
+ <div class="hook" style="top:170px;font-size:96px">Answer: <span>B</span> ✅</div>
+ <div class="sub" style="top:300px;font-size:40px">Kitchen ka North-East ya North — paani ka zone. Bina tod-phod!</div>
+ <div class="card" style="top:410px">
+  <div class="check"><div class="i yes">✓</div><div>RO / matka kitchen ke <b>North-East ya North</b> side</div></div>
+  <div class="check"><div class="i yes">✓</div><div><b>Gas stove se door</b> — paani aur aag alag</div></div>
+  <div class="check"><div class="i yes">✓</div><div>Tapakta nal, leak <b>turant theek</b> karo</div></div>
+  <div class="check"><div class="i no">✕</div><div>Gas ke <b>bilkul bagal mein</b> nahi</div></div>
+  <div class="check"><div class="i no">✕</div><div><b>South-West</b> kone mein nahi</div></div>
+ </div>
+ <div class="save">📌 Save karo — kitchen setup se pehle</div>
+</div>
+
+<!-- 6: send + end -->
+<div class="slide" id="s6">
+ <div class="hook" style="top:190px;font-size:84px;line-height:1.1">📤 Ye post us <span>dost</span> ko bhejo jo <span>naya flat</span> le raha hai</div>
+ <div class="sub" style="top:600px;font-size:40px;color:#C9C6D8">ya mummy-papa ke family group mein bhejo 👨‍👩‍👧</div>
+ <div style="position:absolute;left:0;right:0;top:730px;display:flex;flex-direction:column;align-items:center;gap:18px">
+  <span style="width:140px;height:140px;display:block;color:#B9B1FF">LOGO</span>
+  <div style="font-size:60px;font-weight:800">Vastu Talks</div>
+  <div style="font-size:38px;font-weight:600;color:#B9B1FF">Anayra · Vastu AI 24×7</div>
+ </div>
+ <div class="cta" style="position:absolute;left:80px;right:80px;bottom:170px"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M10.5 18.5h3"/></svg>Download karein · Android &amp; iPhone</div>
+ <div style="position:absolute;left:0;right:0;bottom:96px;text-align:center;font-size:36px;font-weight:700;color:#B9B1FF">Link caption mein hai ↓</div>
+</div>
+
+<script>
+// floor-plan visual: 3x3 Vastu grid of a flat, highlight one zone
+function grid(hi,label,col){
+ const z=['NW','N','NE','W','C','E','SW','S','SE'];let s='<svg width="520" height="420" viewBox="0 0 520 420"><text x="260" y="26" fill="#fff" font-size="26" font-weight="700" text-anchor="middle">N ↑</text>';
+ z.forEach((n,i)=>{const x=80+(i%3)*120,y=44+Math.floor(i/3)*110;const on=hi.includes(n);
+  s+=`<rect x="${x}" y="${y}" width="116" height="106" rx="14" fill="${on?col:'#2E2B40'}" opacity="${on?.9:1}" stroke="#4A4466" stroke-width="2"/><text x="${x+58}" y="${y+62}" fill="${on?'#1F1D2B':'#8F89B0'}" font-size="26" font-weight="700" text-anchor="middle">${n}</text>`});
+ s+=`<text x="260" y="408" fill="#C9C6D8" font-size="26" font-weight="600" text-anchor="middle">${label}</text></svg>`;return s}
+document.getElementById('v2').innerHTML=grid(['SE'],'Gas stove: South-East (Agni)','#B9B1FF');
+document.getElementById('v3').innerHTML=grid(['NE','N'],'RO: North-East / North','#B9B1FF');
+document.getElementById('v4').innerHTML=grid(['SW'],'SW: bhaari saamaan ka zone','#B9B1FF');
+const n=(location.hash||'#1').slice(1);document.getElementById('s'+n).classList.add('on');
+</script>
+</body></html>
