@@ -24,3 +24,4 @@ Media goes in `media/YYYY-MM-DD/`; public URL: https://raw.githubusercontent.com
 - reel-quiz16-tv.html: quiz16 variant (living room TV wall, answer B South-East, lights SE only; send line 'naya TV unit lagwa raha hai'). Sound: quiz16.
 - carousel-quiz-water-purifier.html: carousel variant (kitchen RO / water purifier, answer B North-East/North, lights NE+N; option letters all same colour so the answer isn't given away; hook 104px with nbsp before emoji).
 - reel-quiz16-cooking.html: quiz16 variant (khana banate waqt muh kis taraf, answer B East, lights E only; family-group send line "Mummy ko ya family group mein bhejo"). Sound: quiz16.
+- tip-bookshelf.html: tip variant (bookshelf in a flat: South/West/SW wall lit, NE dashed 'halka rakho'; ends with 'Aapka bookshelf kis direction mein?' one-word question + books-lover send line).
