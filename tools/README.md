@@ -27,3 +27,4 @@ Media goes in `media/YYYY-MM-DD/`; public URL: https://raw.githubusercontent.com
 - tip-bookshelf.html: tip variant (bookshelf in a flat: South/West/SW wall lit, NE dashed 'halka rakho'; ends with 'Aapka bookshelf kis direction mein?' one-word question + books-lover send line).
 - reel-myth17-rent.html: myth17 variant (rent flat myths: Vastu matter karta hai, bina tod-phod remedies, free remedies); send line 'rent ke flat mein rehta hai'. Sound: myth17.
 - reel-myth17-maindoor.html: myth17 variant (flat main door myths in a high-rise: sirf East-facing shubh nahi, lift ke saamne door = bina tod-phod fix, jooton ka dher nahi → band rack W/SW); send line "Naya flat dekh rahe dost ko bhejo". Sound: myth17.
+- carousel-quiz-couple-photo.html: carousel variant (bedroom couple / shaadi ki photo, answer B South-West wall, lights SW only; options A NE, C North wall; nayi-shaadi-friend send line; hook 100px two lines).
