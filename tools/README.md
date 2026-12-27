@@ -26,3 +26,4 @@ Media goes in `media/YYYY-MM-DD/`; public URL: https://raw.githubusercontent.com
 - reel-quiz16-cooking.html: quiz16 variant (khana banate waqt muh kis taraf, answer B East, lights E only; family-group send line "Mummy ko ya family group mein bhejo"). Sound: quiz16.
 - tip-bookshelf.html: tip variant (bookshelf in a flat: South/West/SW wall lit, NE dashed 'halka rakho'; ends with 'Aapka bookshelf kis direction mein?' one-word question + books-lover send line).
 - reel-myth17-rent.html: myth17 variant (rent flat myths: Vastu matter karta hai, bina tod-phod remedies, free remedies); send line 'rent ke flat mein rehta hai'. Sound: myth17.
+- reel-myth17-maindoor.html: myth17 variant (flat main door myths in a high-rise: sirf East-facing shubh nahi, lift ke saamne door = bina tod-phod fix, jooton ka dher nahi → band rack W/SW); send line "Naya flat dekh rahe dost ko bhejo". Sound: myth17.
