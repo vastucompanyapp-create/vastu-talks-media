@@ -30,3 +30,4 @@ Media goes in `media/YYYY-MM-DD/`; public URL: https://raw.githubusercontent.com
 - carousel-quiz-couple-photo.html: carousel variant (bedroom couple / shaadi ki photo, answer B South-West wall, lights SW only; options A NE, C North wall; nayi-shaadi-friend send line; hook 100px two lines).
 - reel-quiz16-brahmasthan.html: quiz16 variant (flat centre / Brahmasthan, answer B khaali-saaf-roshan, lights centre cell only; shifting-next-month send line). Sound: quiz16.
 - tip-windchime.html: tip variant (wind chime: metal West/NW, lakdi East/SE lit, no dashed cell; ends with 'Aapke ghar wind chime hai? Haan ya Na?' question + family-group send line).
+- reel-quiz16-diya.html: quiz16 variant (diya ki lau direction, answer B East, lights E + N softer; family-group send line). Sound: quiz16.
