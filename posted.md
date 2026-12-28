@@ -133,11 +133,14 @@ Note: the Kitchen tip video went live on Facebook at 19:00 and was posted to Ins
 
 ## Performance notes
 (Updated by the weekly report; daily runs favour what works here.)
-2026-12-23 (data 17-22 Dec, Windsor cache ~1 day old): Instagram 1 follower, ~430 views over 28 posts, 2 likes, 1 save, 0 shares, no real comments. Facebook 2-21 viewers per post, 0 reactions.
-- Best: quiz Reels (pooja room quiz 91 IG views, sleep direction quiz 32) and myth vs fact Reels (flat colours 41). Facebook best: new-flat move-in chat Reel (21 viewers).
-- Weakest: images (1-5 reach on IG) and 8 s tip videos (2-6 views).
-- Average Reel watch time only 1-5 s on ~20 s Reels -> hook must be fully visible on frame 0, Reels 12-18 s, content by 1.5-2 s.
-- Owner asked (2026-12-23) to focus on engagement: more quiz + myth vs fact, one-word comment questions, save/share lines.
+2026-12-28 (posts 22-28 Dec vs 15-21 Dec, Windsor data fresh): IG views 393 -> 180, reach 305 -> 134 (per post 18 -> 6), likes 2 -> 0, real comments 0 -> 0, saves 1 -> 1, shares 0 -> 0, avg Reel watch 2.7 -> 2.4 s; IG followers still 1. FB unique viewers 119 -> 80 (1-7 per post, 0 reactions); Page follows 4880 -> 4873 (-7).
+- Best IG this week: bookshelf tip (17 views), WFH desk myth vs fact (15), washing machine quiz (13), fridge tip (13). Full watches: gas & sink tip 8.0 s, rent myth 6.8 s, cooking quiz 5.0 s. FB best: electronics myth vs fact (7); all-time FB best = chat Reels (move-in chat 32 viewers).
+- Weakest: 12 pm quiz carousels (avg 4 IG views, reach 1, never shown to non-followers) and quiz images; mandir tip, wind chime tip, Brahmasthan quiz (0-1 views). Ritual-item topics (mandir, diya, wind chime, money plant, pitron photo) do worse than everyday flat furniture/appliance topics (bookshelf, WFH desk, washing machine, fridge, kitchen gas/sink).
+- Do more: Reels on practical "where do I put X in my flat" topics; myth vs fact and countdown/checklist Reels; one chat-with-Anayra Reel every 2 days (best on FB).
+- Do less: carousels and static images -> make the 12 pm slot a Reel (countdown/checklist or chat) instead of a carousel until IG has 100+ followers.
+- Hook: watch time is ~2.4 s, so the first 2 s must show a concrete problem in a flat with a bold question ("Fridge galat jagah pe hai?") plus visual of the object; no logo/intro; keep Reels 12-16 s, tip videos 8 s.
+- Comments: 0 real comments in 2 weeks with "0,1,2 ya 3?" prompts -> ask one easy A/B question ("A ya B? comment karo") shown on screen for 2+ s, and add "Save karo for your new flat" line for saves.
+- Repeat winners: reuse the best hooks (pooja room quiz 91 views, wall colours myth 41, sleep direction quiz 32) with new rooms/objects; avoid near-duplicate topics on the same day.
 
 ## Replied comments
 (none yet)
