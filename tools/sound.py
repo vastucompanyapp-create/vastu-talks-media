@@ -98,6 +98,14 @@ def build(kind):
         for k in range(3): s += pop(10.0+k*1.2,.14,D,f=1000+k*120) + bell(10.2+k*1.2,[1108.7,1396.9,1661.2][k],.14,D)
         s += bell(14.0,1108.7,.18,D) + pop(14.6,.14,D) + bell(15.3,1396.9,.16,D)
         s += bell(17.7,1108.7,.24,D) + bell(17.75,1661.2,.14,D) + bell(18.5,2217.5,.14,D)
+    elif kind == 'chat16':  # 16 s, matches reel-chat16-masterbed.html
+        D = 16.0; s = drone(D)
+        s += bell(0.05,1108.7,.24,D) + bell(0.1,1661.2,.12,D)
+        s += pop(1.9,.16,D) + pop(2.4,.14,D,f=1100)
+        for k in range(5): s += pop(3.2+k*0.28, .05, D, f=1400)
+        s += bell(4.6,1661.2,.2,D)
+        s += bell(8.4,1108.7,.2,D) + bell(9.0,1396.9,.18,D) + pop(10.6,.14,D,f=1100) + pop(12.2,.14,D,f=1300)
+        s += bell(14.0,1108.7,.24,D) + bell(14.05,1661.2,.14,D) + pop(14.7,.12,D,f=1300)
     else:
         D = 8.0; s = drone(D)
         for i in range(9): s += pop(0.3+i*0.08, .06, D, f=700+i*60)
